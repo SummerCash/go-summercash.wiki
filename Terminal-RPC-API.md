@@ -46,4 +46,22 @@ Logging an Account's Hex Byte Value:
 accounts.Bytes(0x040123456) // Replace with account address; returns account hex encoding (prefixed with 0x)
 ```
 
+#### Crypto
 
+Hashing via Sha3:
+
+```Go
+crypto.Sha3(despacito) // Returns hex-encoded sha3 hash of input (no 0x)
+```
+
+Hashing via Sha3d:
+
+```Go
+crypto.Sha3d(despacito) // Returns hex-encoded sha3d hash of input (no 0x)
+```
+
+Hashing via Sha3n:
+
+```Go
+crypto.Sha3n(despacito, n) // Replace n with num of repeated hashes; returns hex-encoded sha3n hash of input (no 0x)
+```
