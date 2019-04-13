@@ -2,6 +2,6 @@
 
 # Contents
 
-* [[Installation|installation]]
-* [[General Usage|usage]]
-* [[Terminal RPC API|term_rpc_api]]
+* [[Installation|Installation]]
+* [[General Usage|Usage]]
+* [[Terminal RPC API|Term RPC API]]
