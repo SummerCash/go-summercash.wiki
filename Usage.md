@@ -34,8 +34,9 @@ go-summercash
 
 ## Flags
 
-| terminal          | Starts node with terminal.                                  |
+| Flag Name         | Flag Description                                            |
 |-------------------|-------------------------------------------------------------|
+| terminal          | Starts node with terminal.                                  |
 | no-upnp           | Disables NAT mapping via UPnP.                              |
 | rpc-port          | Launches node with specified RPC port.                      |
 | forward-rpc       | Forces mapping of rpc-port on NAT.                          |
