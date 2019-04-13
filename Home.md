@@ -4,4 +4,4 @@
 
 * [[Installation|Installation]]
 * [[General Usage|Usage]]
-* [[Terminal RPC API|Term RPC API]]
+* [[Terminal RPC API|Terminal RPC API]]
