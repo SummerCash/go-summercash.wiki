@@ -91,3 +91,35 @@ Obtaining the Total Circulating Supply From a Config:
 ```Go
 config.GetTotalSupply() // Returns decimal total supply
 ```
+
+#### Transactions
+
+Creating a New Transaction:
+
+```Go
+transaction.NewTransaction(sender_address, recipient_address, amount) // Returns transaction hash
+```
+
+Signing a Transaction:
+
+```Go
+transaction.SignTransaction(0x040123456) // Replace with transaction hash; returns transaction signature JSON value
+```
+
+Publishing a Transaction:
+
+```Go
+transaction.Publish(0x040123456) // Replace with transaction hash; returns success/error message
+```
+
+Logging the JSON String Value of a Transaction:
+
+```Go
+transaction.String(0x040123456) // Replace with transaction hash; returns JSON tx string value
+```
+
+Verifying a Transaction's Signature:
+
+```Go
+transaction.VerifyTransactionSignature(0x040123456) // Replace with transaction hash; returns bool
+```
