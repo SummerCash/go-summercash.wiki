@@ -65,3 +65,29 @@ Hashing via Sha3n:
 ```Go
 crypto.Sha3n(despacito, n) // Replace n with num of repeated hashes; returns hex-encoded sha3n hash of input (no 0x)
 ```
+
+#### Config
+
+Creating a new Chain Config:
+
+```Go
+config.NewChainConfig("genesis.json") // Replace with genesis file path; returns JSON value of initialized config
+```
+
+Logging the Hex Byte Value of a Config:
+
+```Go
+config.Bytes() // Returns hex-encoded config byte value (has 0x)
+```
+
+Logging the JSON String Value of a Config:
+
+```Go
+config.String() // Returns JSON config string value
+```
+
+Obtaining the Total Circulating Supply From a Config:
+
+```Go
+config.GetTotalSupply() // Returns decimal total supply
+```
