@@ -16,7 +16,7 @@ go run main.go --terminal --rpc-address 127.0.0.1
 
 #### Accounts
 
-Creating a new Accounts:
+Creating a new Account:
 
 ```Go
 accounts.NewAccount() // Returns account address and private key
